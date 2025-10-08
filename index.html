@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+
+  <title>DOM Manipulation Examples - Dark Mode Fixed</title>
+
+</head>
+<body>
+  <h1>🌟 Basic DOM Manipulation Examples</h1>
+
+  <!-- Tab Buttons -->
+  <div class="tab-buttons">
+    <button onclick="showTab('darkmode')">1 Dark Mode</button>
+    <button onclick="showTab('greeting')">2 Greeting</button>
+    <button onclick="showTab('gallery')">3️ Gallery</button>
+    <button onclick="showTab('form')">4️ Form Validation</button>
+    <button onclick="showTab('counter')">5️ Char Counter</button>
+  </div>
+
+  <!-- 1️⃣ Dark Mode -->
+  <div id="darkmode" class="tab-content active">
+    <h2>🌓 Toggle Dark Mode</h2>
+    <p>Click below to switch between light and dark themes.</p>
+    <button id="toggleTheme">Switch Theme</button>
+  </div>
+
+  <!-- 2️⃣ Greeting -->
+  <div id="greeting" class="tab-content">
+    <h2>💬 Greeting Card Generator</h2>
+    <input type="text" id="nameInput" placeholder="Enter your name" />
+    <p id="greetingText">Hello!</p>
+  </div>
+
+  <!-- 3️⃣ Image Gallery -->
+  <div id="gallery" class="tab-content">
+    <h2>🖼️ Vacation Gallery</h2>
+    <img id="galleryImg" src="https://picsum.photos/id/1015/300/200" alt="Gallery Image">
+    <br>
+    <button id="prevImg">Previous</button>
+    <button id="nextImg">Next</button>
+  </div>
+
+  <!-- 4️⃣ Form Validation -->
+  <div id="form" class="tab-content">
+    <h2>📧 Email Form</h2>
+    <form id="emailForm">
+      <input type="email" id="emailInput" placeholder="Enter your email">
+      <button type="submit">Submit</button>
+      <p id="errorMsg" class="error">Email is required!</p>
+    </form>
+  </div>
+
+  <!-- 5️⃣ Character Counter -->
+  <div id="counter" class="tab-content">
+    <h2>📝 Tweet Composer</h2>
+    <textarea id="tweetBox" maxlength="280" placeholder="Write your tweet..."></textarea>
+    <p id="charCount">240 characters remaining</p>
+  </div>
+
+  <script src="script.js">
+   
+  </script>
+</body>
+</html>
